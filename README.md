@@ -207,11 +207,13 @@ envíos.
 - Sitio web: https://www.sbc1103.org
 - Aviso de privacidad del sitio: https://www.sbc1103.org/privacy-policy
 
-## Creciendo juntos, con paciencia
+## Creciendo juntos, con paciencia y apertura
 
 La red SBC1103 la construyen sus participantes. Puede crecer despacio y de
 forma saludable, con la paciencia y las aportaciones de todas y todos,
 mientras construimos y cuidamos una comunidad acogedora y servicial.
+
+SBC1103 es una comunidad abierta. Los desarrolladores son libres de crear sus propias implementaciones y sus propias redes, y libres de unirse a la red SBC1103 existente o de integrar su red con ella. Nuestro objetivo es dar la bienvenida a tantos participantes como sea posible y compartir lo que creamos, en todo el mundo, para que las personas en todas partes puedan ayudarse unas a otras. 
 
 ## Licencia
 
