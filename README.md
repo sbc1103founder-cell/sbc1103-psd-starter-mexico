@@ -217,9 +217,7 @@ SBC1103 es una comunidad abierta. Los desarrolladores son libres de crear sus pr
 
 ## Licencia
 
-La documentación de este repositorio se ofrece bajo CC BY 4.0; mira
-[LICENSE-DOCS](LICENSE-DOCS). El nombre y el logotipo SBC1103-PSD se rigen
-por [TRADEMARK.md](TRADEMARK.md).
+Salvo que se indique lo contrario, el código fuente y las implementaciones de referencia se ofrecen bajo la [Apache License 2.0](https://github.com/sbc1103founder-cell/sbc1103-psd/blob/main/LICENSE). El Acuerdo SBC1103-PSD, la especificación, la documentación y las plantillas se ofrecen bajo CC BY 4.0 (consulta [LICENSE-DOCS](LICENSE-DOCS)). Estas licencias no otorgan derechos para usar el nombre o el logotipo SBC1103-PSD, ni para afirmar conformidad con el Acuerdo SBC1103-PSD; consulta [TRADEMARK.md](TRADEMARK.md).
 
 ## Opcional: la app SBC1103
 
