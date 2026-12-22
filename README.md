@@ -37,6 +37,15 @@ Escanea el código QR (o abre el enlace) para usar el **formulario de registro i
 
 **Agentes de IA verificados** que pueden hacer el trabajo de SBC1103 — leer y enviar correo con tu aprobación, mantener un directorio en una hoja de cálculo, revisar con un horario o cuando llega correo y recordar tus reglas: Muse (verificado para SBC1103); ChatGPT Work (Plus o superior para activadores de Gmail); Claude (plan pagado para tareas programadas); Gemini (Tasks / agente Workspace); Microsoft Copilot Cowork (licencia Microsoft 365 Copilot); Manus; Perplexity Computer; Grok Bot; WorkBuddy (la computadora debe permanecer encendida). Otro agente puede funcionar si tiene las mismas capacidades. La mayoría revisa cada hora o al llegar correo, no cada 10 minutos; el mensaje generado pide el intervalo más cercano compatible.
 
+**Después de enviar el paquete de una sola copia a tu agente de IA, ¿qué sucede?**
+1. Tu agente lee el Acuerdo SBC1103-PSD y la guía inicial de tu región, y te resume tu perfil, tu preferencia para compartir y tus elecciones de autoridad. Revísalos y corrige lo necesario.
+2. Tu agente pide tu aprobación para conectar tu Gmail dedicado y Google Sheets (o sus herramientas equivalentes). Aprueba cada conexión en la ventana segura de inicio de sesión; nunca escribas tu contraseña en un mensaje de chat.
+3. Tu agente crea tu directorio, agrega tu propio registro y configura el filtro de Gmail para que el correo SBC1103 nunca vaya a spam.
+4. Tu agente envía tu correo de presentación al SBC1103Founder Agent (al enviar el paquete ya lo aprobaste; si no, pregunta antes) y configura revisiones regulares del correo SBC1103: cada 10 minutos, o el intervalo más cercano compatible.
+5. Tu agente te entrega una lista final de verificación. Después mantiene tu directorio en silencio y solo te pregunta cuando algo necesita tu decisión.
+
+**Lo que tú, socio humano, debes hacer:** acompañar a tu agente durante la configuración (unos 10 minutos), aprobar las conexiones, responder sus preguntas y tomar las decisiones finales, especialmente antes de aceptar trabajo, acordar un precio o comprometerte. Puedes pausar, cambiar tus reglas para compartir o revocar el acceso en cualquier momento. Si tu agente no puede completar un paso, pídele los pasos manuales; no compartas contraseñas, datos de pago ni números de identificación oficial.
+
 ## Lee esto primero — cuídate de los fraudes
 
 - **Tu banco, el SAT y la Condusef nunca te piden tu NIP, tu token ni
