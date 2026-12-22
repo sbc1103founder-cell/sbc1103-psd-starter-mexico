@@ -221,12 +221,8 @@ La documentación de este repositorio se ofrece bajo CC BY 4.0; mira
 [LICENSE-DOCS](LICENSE-DOCS). El nombre y el logotipo SBC1103-PSD se rigen
 por [TRADEMARK.md](TRADEMARK.md).
 
-## Optional: the SBC1103 app
+## Opcional: la app SBC1103
 
-The free **SBC1103 app** is an optional companion that walks you through setup in five short pages: fill in four fields once, review your choices, then send one complete setup packet to Muse — no copying between apps. It has no account of its own, collects no data, and keeps your entries only on your phone. Using the app is optional; this guide works without it.
-
-- **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
-- **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
-- **iOS:** submitted and in App Review; the App Store link will be added here after approval.
+La app gratuita SBC1103 es una compañera opcional: ingresa tu información una vez, revisa los valores predeterminados y envía un paquete de configuración a tu agente de IA. No necesitas la app para unirte: el formulario QR de arriba es suficiente. Instala el APK de Android v1.0.8 solo desde el enlace oficial de esta guía: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8, nunca desde un archivo enviado en un chat. Para ser probador cerrado de Google Play, escribe a sbc1103founder@gmail.com desde la cuenta de Google que usas en Google Play. La versión iOS está en revisión de Apple.
 
 
