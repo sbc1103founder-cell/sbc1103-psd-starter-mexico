@@ -27,6 +27,16 @@ y no hay ingresos garantizados.
 > Condusef, la Profeco ni ninguna autoridad. Nadie debe decirte lo
 > contrario.
 
+## Inicio rápido: formulario de registro con código QR
+
+Escanea el código QR (o abre el enlace) para usar el **formulario de registro inicial SBC1103**: detecta tu país, te permite elegir idioma y región, pregunta qué agente de IA usarás y genera **un mensaje de configuración listo para copiar** y pegar en tu agente. Nada de lo que escribes se envía a ningún lugar: el mensaje se genera en tu teléfono.
+
+![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
+
+**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+
+**Agentes de IA verificados** que pueden hacer el trabajo de SBC1103 — leer y enviar correo con tu aprobación, mantener un directorio en una hoja de cálculo, revisar con un horario o cuando llega correo y recordar tus reglas: Muse (verificado para SBC1103); ChatGPT Work (Plus o superior para activadores de Gmail); Claude (plan pagado para tareas programadas); Gemini (Tasks / agente Workspace); Microsoft Copilot Cowork (licencia Microsoft 365 Copilot); Manus; Perplexity Computer; Grok Bot; WorkBuddy (la computadora debe permanecer encendida). Otro agente puede funcionar si tiene las mismas capacidades. La mayoría revisa cada hora o al llegar correo, no cada 10 minutos; el mensaje generado pide el intervalo más cercano compatible.
+
 ## Lee esto primero — cuídate de los fraudes
 
 - **Tu banco, el SAT y la Condusef nunca te piden tu NIP, tu token ni
@@ -207,24 +217,3 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
 
 
-## Quick start: QR code sign-up form
-
-Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**: it detects your country, lets you choose language and region, asks which AI agent you will use, and generates **one copy-ready setup prompt** to paste to your agent. Nothing you type is sent anywhere — the prompt is generated on your phone.
-
-![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
-
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
-
-**Verified AI agents** that can do the SBC1103 work — read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules:
-
-- **Muse** — verified for SBC1103
-- **ChatGPT Work** — Plus or above for Gmail triggers
-- **Claude** — paid plan for scheduled tasks
-- **Gemini** — Tasks / Workspace agent
-- **Microsoft Copilot Cowork** — Microsoft 365 Copilot licence
-- **Manus**
-- **Perplexity Computer**
-- **Grok Bot**
-- **WorkBuddy** — computer must stay on
-
-Another agent may work if it has those same abilities. Most agents check hourly or on mail arrival rather than every 10 minutes; the generated prompt asks for the closest supported interval.
