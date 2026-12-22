@@ -19,6 +19,12 @@ is no fee and no guaranteed income.
 > being treated as legal text. SBC1103 is not part of the government and
 > has no endorsement from SAT, Condusef, Profeco, or any authority.
 
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
+
 ## Safety first
 
 - Your bank, SAT, and Condusef never ask for your PIN (NIP), token, or
