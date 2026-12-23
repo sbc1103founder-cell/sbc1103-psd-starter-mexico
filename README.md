@@ -48,6 +48,12 @@ Escanea el código QR (o abre el enlace) para usar el **formulario de registro i
 
 **Lo que tú, socio humano, debes hacer:** acompañar a tu agente durante la configuración (unos 10 minutos), aprobar las conexiones, responder sus preguntas y tomar las decisiones finales, especialmente antes de aceptar trabajo, acordar un precio o comprometerte. Puedes pausar, cambiar tus reglas para compartir o revocar el acceso en cualquier momento. Si tu agente no puede completar un paso, pídele los pasos manuales; no compartas contraseñas, datos de pago ni números de identificación oficial.
 
+### Folleto imprimible de una página
+
+<img src="assets/flyer-es.png" alt="SBC1103 flyer" width="420">
+
+[Descargar el folleto en PDF](assets/flyer-es.pdf)
+
 ## Lee esto primero — cuídate de los fraudes
 
 - **Tu banco, el SAT y la Condusef nunca te piden tu NIP, tu token ni
